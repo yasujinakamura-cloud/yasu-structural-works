@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Preview A — Minimal Gallery | Yasu Nakamura</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pv-a">
+  <a class="skip" href="#grid">Skip to the index</a>
+
+  <header class="top">
+    <span class="top__mast">Photography · Leica Monochrome</span>
+    <nav class="top__nav" aria-label="Main navigation">
+      <a href="#grid">WORKS</a>
+      <a href="/street-log/">street-log</a>
+      <a href="mailto:yasuji.nakamura@gmail.com?subject=Photography%20commission%20inquiry">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="a-hero" aria-label="Cover">
+    <div class="a-hero__head fade">
+      <h1 class="a-name"><span>Yasu</span> <span>Nakamura</span></h1>
+      <p class="label">Photographer · Osaka / Hong Kong</p>
+    </div>
+
+    <figure class="a-hero__fig">
+      <a href="/series/structure/intro.html" aria-label="STRUCTURE — open the series">
+        <img src="/images/covers/structure.jpg" alt="A woman in silhouette walks a dark corridor of glass and tile toward a bright white wall; her reflection stands in the mirrored panel at right." width="1086" height="724" fetchpriority="high">
+      </a>
+      <figcaption class="label"><span>STRUCTURE</span><span>WE MOVE. THE GRID REMAINS.</span></figcaption>
+    </figure>
+
+    <p class="a-statement fade fade--2">Light is force. Structure is resistance.</p>
+
+    <div class="a-hero__bar fade fade--3">
+      <a class="cue" href="#grid">Index <span aria-hidden="true">↓</span></a>
+      <div class="snd" aria-label="New York jazz-funk groove">
+        <p class="snd__label">NY / JAZZ–FUNK</p>
+        <button type="button" data-sound-toggle aria-pressed="false" aria-label="Play New York jazz-funk sound">SOUND OFF ▶</button>
+        <label class="snd__vol">VOL<input type="range" min="0" max="100" value="25" step="1" data-sound-volume aria-label="Music volume"></label>
+        <p class="snd__status" data-sound-status role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <section id="grid" class="sec" aria-labelledby="idx-title">
+      <div class="a-wrap">
+        <div class="sec__head">
+          <h2 class="sec__title" id="idx-title">Index</h2>
+          <p class="label">Four photographic series · one motion archive</p>
+        </div>
+
+        <ul class="a-grid" role="list">
+          <li data-reveal>
+            <a class="card" href="/series/structure/intro.html">
+              <span class="ph"><img src="/images/covers/structure.jpg" alt="STRUCTURE — a silhouetted figure in a dark corridor" width="1086" height="724" loading="lazy" decoding="async"></span>
+              <span class="a-cap"><span class="a-cap__num">01</span><span class="a-cap__title card__title">STRUCTURE</span><span class="a-cap__sub label">Resistance in form</span><span class="card__go" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card" href="/series/light/intro.html">
+              <span class="ph"><img src="/images/covers/light.jpg" alt="LIGHT — monochrome cover photograph" width="2048" height="1363" loading="lazy" decoding="async"></span>
+              <span class="a-cap"><span class="a-cap__num">02</span><span class="a-cap__title card__title">LIGHT</span><span class="a-cap__sub label">Force against void</span><span class="card__go" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card" href="/series/velocity/intro.html">
+              <span class="ph"><img src="/images/covers/velocity.jpg" alt="VELOCITY — monochrome cover photograph" width="1400" height="935" loading="lazy" decoding="async"></span>
+              <span class="a-cap"><span class="a-cap__num">03</span><span class="a-cap__title card__title">VELOCITY</span><span class="a-cap__sub label">Motion as pressure</span><span class="card__go" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card" href="/series/nocturne/intro.html">
+              <span class="ph"><img src="/images/covers/nocturne.jpg" alt="NOCTURNE — monochrome cover photograph" width="1400" height="933" loading="lazy" decoding="async"></span>
+              <span class="a-cap"><span class="a-cap__num">04</span><span class="a-cap__title card__title">NOCTURNE</span><span class="a-cap__sub label">Silence with teeth</span><span class="card__go" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+        </ul>
+
+        <a class="film a-film" href="/street-log/" aria-label="street-log — watch all 4 films" data-reveal>
+          <span class="film__thumb"><img src="https://i.ytimg.com/vi/AeQr_v7EJYk/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="film__play" aria-hidden="true">▶</span></span>
+          <span class="a-film__body">
+            <span class="label">4 Films · Motion archive</span>
+            <span class="film__title a-film__title">street-log</span>
+            <span class="film__desc">Monochrome walks — pressure of the street, recorded in motion.</span>
+            <span class="film__titles" role="list">
+              <span role="listitem">Street Photography at Osaka (Vol.2)</span>
+              <span role="listitem">Street Photography at Osaka (Vol.1)</span>
+              <span role="listitem">Urban Street Photography (B&amp;W)</span>
+              <span role="listitem">Street Photography at HongKong (Vol.1)</span>
+            </span>
+            <span class="film__go">Watch films <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sec a-com" id="commission" aria-labelledby="cm-top" data-reveal>
+      <p class="label">Photography commission</p>
+      <h2 class="com__title a-com__title" id="cm-top">Commission a shoot</h2>
+      <p class="com__lede">Editorial, campaign and brand work in monochrome. Tell me about the story, format and timing.</p>
+      <a class="btn" href="mailto:yasuji.nakamura@gmail.com?subject=Photography%20commission%20inquiry">Commission a shoot <span aria-hidden="true">→</span></a>
+      <p class="com__addr"><span class="com__email">yasuji.nakamura@gmail.com</span><button class="copy" type="button" data-copy-email>Copy</button><span class="cm__status" role="status" aria-live="polite"></span></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© Yasu Nakamura — Monochrome photography</span>
+    <a href="https://www.youtube.com/@YasuNakamura" target="_blank" rel="noopener noreferrer">YouTube</a>
+  </footer>
+
+  <script src="/assets/city-sound.js?v=20261003-clap" defer></script>
+  <script src="/assets/commission.js?v=1" defer></script>
+  <script src="../reveal.js" defer></script>
+</body>
+</html>

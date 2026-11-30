@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Top page redesign — preview | Yasu Nakamura</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <style>
+    .hub{ max-width:1080px; margin:0 auto; padding:clamp(48px,8vw,112px) var(--gutter); }
+    .hub h1{ font-family:var(--serif); font-weight:500; font-size:clamp(32px,4vw,52px); line-height:1.1; margin-bottom:12px; }
+    .hub__lead{ color:var(--sub); max-width:40em; margin-bottom:clamp(40px,6vw,72px); }
+    .hub__list{ display:grid; border-top:1px solid var(--line); }
+    .hub__item{
+      display:grid; grid-template-columns:3.2em minmax(0,1fr) auto; align-items:baseline; gap:8px 24px;
+      padding:26px 0; border-bottom:1px solid var(--line);
+    }
+    .hub__key{ font-family:var(--serif); font-style:italic; font-size:44px; line-height:.8; color:var(--sub); }
+    .hub__name{ display:block; font-family:var(--serif); font-weight:500; font-size:30px; line-height:1.1; margin-bottom:6px; }
+    .hub__desc{ display:block; color:var(--sub); font-size:14px; }
+    .hub__item:hover .hub__name{ color:var(--accent); }
+    .hub__live{ margin-top:36px; }
+    .hub__live a{ display:inline-flex; align-items:center; min-height:44px; color:var(--ink); border-bottom:1px solid var(--line); }
+    @media (max-width:600px){ .hub__item{ grid-template-columns:2.4em 1fr; } .hub__item .card__go{ display:none; } }
+  </style>
+</head>
+<body>
+  <main class="hub">
+    <p class="label">Local preview · not published</p>
+    <h1>トップページ デザイン3案</h1>
+    <p class="hub__lead">既存の写真・文言・音楽・メール機能をそのまま使った比較用のプレビューです。本番サイトのファイルは変更していません。</p>
+
+    <div class="hub__list">
+      <a class="hub__item card" href="a/">
+        <span class="hub__key">A</span>
+        <span><span class="hub__name card__title">Minimal Gallery</span><span class="hub__desc">一枚の写真を壁に掛けるように中央へ。静かで対称的な構成。</span></span>
+        <span class="card__go" aria-hidden="true">→</span>
+      </a>
+      <a class="hub__item card" href="b/">
+        <span class="hub__key">B</span>
+        <span><span class="hub__name card__title">Editorial Contrast</span><span class="hub__desc">誌面のような巨大な名前と、ずらして組んだ非対称グリッド。</span></span>
+        <span class="card__go" aria-hidden="true">→</span>
+      </a>
+      <a class="hub__item card" href="c/">
+        <span class="hub__key">C</span>
+        <span><span class="hub__name card__title">Cinematic Dark</span><span class="hub__desc">画面いっぱいの一枚をスクリーンに見立て、文字はタイトルカードとして置く。</span></span>
+        <span class="card__go" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <p class="hub__live"><a href="/index.html?desktop=1">現在の本番トップ（比較用の写し）を見る →</a></p>
+  </main>
+</body>
+</html>
